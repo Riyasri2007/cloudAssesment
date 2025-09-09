@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Job Vacancies</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="hospital-logo.png" alt="Hospital Logo" class="logo">
+            <h1>ABC Hospital</h1>
+            <h2>Job Vacancies</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="job-list">
+            <h3>Current Openings</h3>
+
+            <div class="job">
+                <img src="./images (1).jfif" alt="Registered Nurse" class="job-image">
+                <h4>Registered Nurse</h4>
+                <p><strong>Location:</strong> City Hospital</p>
+                <p><strong>Salary:</strong> $60,000/year</p>
+                <p><strong>Responsibilities:</strong> Provide patient care, assist with procedures, and maintain patient records.</p>
+                <p><strong>Requirements:</strong> Valid RN License, 3+ years of experience, strong communication skills.</p>
+                <a href="#apply" class="btn">Apply Now</a>
+            </div>
+
+            <div class="job">
+                <img src="./images (2).jfif" alt="Medical Laboratory Technician" class="job-image">
+                <h4>Medical Laboratory Technician</h4>
+                <p><strong>Location:</strong> City Hospital</p>
+                <p><strong>Salary:</strong> $45,000/year</p>
+                <p><strong>Responsibilities:</strong> Perform diagnostic tests, analyze samples, and report results.</p>
+                <p><strong>Requirements:</strong> Degree in Medical Technology, 2+ years of experience.</p>
+                <a href="#apply" class="btn">Apply Now</a>
+            </div>
+
+            <div class="job">
+                <img src="./images (3).jfif" alt="Pharmacist" class="job-image">
+                <h4>Pharmacist</h4>
+                <p><strong>Location:</strong> City Hospital</p>
+                <p><strong>Salary:</strong> $75,000/year</p>
+                <p><strong>Responsibilities:</strong> Dispense medications, counsel patients, and monitor prescriptions.</p>
+                <p><strong>Requirements:</strong> PharmD degree, state certification, 2+ years of experience.</p>
+                <a href="#apply" class="btn">Apply Now</a>
+            </div>
+        </section>
+
+        <section id="apply" class="apply-form">
+            <h3>Application Form</h3>
+            <form action="#" method="POST">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="job">Job Position:</label>
+                <select id="job" name="job">
+                    <option value="nurse">Registered Nurse</option>
+                    <option value="lab_tech">Medical Laboratory Technician</option>
+                    <option value="pharmacist">Pharmacist</option>
+                </select>
+
+                <label for="cv">Upload Resume:</label>
+                <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+
+                <button type="submit" class="btn">Submit Application</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ABC Hospital. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
